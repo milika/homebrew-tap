@@ -1,8 +1,8 @@
 cask "testmonitor" do
-  version "1.0.0"
-  sha256 "4ac0dfd14f55a23546fadd4ab000dd9af5c4a53e33828b0079d691fc85bf0a39"
+  version "1.1.0"
+  sha256 "1e5255dbac45873108a2dacafa9beb2817cd6bd7abde7b6780aa6c73d3f1ed03"
 
-  url "https://github.com/milika/TestMonitor/releases/download/v#{version}/TestMonitor-1.0.dmg"
+  url "https://github.com/milika/TestMonitor/releases/download/v#{version}/TestMonitor-1.1.dmg"
   name "TestMonitor"
   desc "macOS menu bar app for monitoring XCTest runs in real time"
   homepage "https://github.com/milika/TestMonitor"
